@@ -1,29 +1,65 @@
-# Hi, I'm Muhammad Ahtisham Irfan
+<div align="center">
 
-**Front-End Developer & Virtual Assistant** from Okara, Pakistan — available for remote work.
+<img src="profile-banner.png" alt="Muhammad Ahtisham Irfan — Front-End Developer & Virtual Assistant" width="100%" />
 
-I help small businesses and agencies with clean, fast websites and reliable remote support.
+<br/>
 
-## What I do
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ahtisham-irfan/)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/ahtisham_irfan)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahtishamsoftwaredeveloper@gmail.com)
 
-- Front-end websites & landing pages — HTML, CSS, JavaScript, mobile-friendly and fast
-- Website fixes & improvements — layout, responsiveness, and a clear next step for customers
-- UI/UX & graphic design support — including Adobe Photoshop
-- Virtual assistance — admin, operations, customer support and social media support
-- Python projects — automation and AI/NLP experiments
+**Available for remote work** · Okara, Punjab, Pakistan
 
-## Background
+</div>
 
-- B.Sc. Computer Science, University of Agriculture Faisalabad (2026)
-- Graphic Design / UI-UX (NAVTTC), Social Media Advertising (Coursera), Freelancing (DigiSkills)
+---
+
+## 👋 About Me
+
+I'm a **Front-End Developer & Virtual Assistant** who helps small businesses and agencies with **clean, fast websites** and **reliable remote support**.
+
+I prefer to start with one small, well-defined task — so you can judge the quality before committing to anything bigger.
+
+## 🛠️ What I Do
+
+| 💻 Development | 🎨 Design | 🤝 Remote Support |
+|---|---|---|
+| Front-end websites & landing pages | UI/UX design support | Virtual assistance |
+| Website fixes & improvements | Graphic design (Photoshop) | Admin & operations |
+| Mobile-friendly, fast, accessible | Social media creatives | Customer support |
+| Python automation & AI experiments | Clean, modern layouts | Social media support |
+
+## 🧰 Tech & Tools
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Figma](https://img.shields.io/badge/UI%2FUX-Design-7C3AED?style=for-the-badge&logo=figma&logoColor=white)
+
+</div>
+
+## 🎓 Background
+
+- **B.Sc. Computer Science** — University of Agriculture Faisalabad (2026)
+- **Graphic Design / UI-UX** — NAVTTC
+- **Social Media Advertising** — Coursera
+- **Freelancing** — DigiSkills
 - Customer service experience — clear communication is part of the work, not an extra
 
-## Work with me
+## 🚀 Work With Me
 
-I prefer to start with one small, well-defined task so you can judge the quality before committing to anything bigger.
+Open to **remote freelance projects, contract work, and full-time remote roles**.
 
-- Email: ahtishamsoftwaredeveloper@gmail.com
-- Fiverr: https://www.fiverr.com/ahtisham_irfan
-- LinkedIn: https://www.linkedin.com/in/muhammad-ahtisham-irfan/
+- 📧 **Email:** ahtishamsoftwaredeveloper@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/muhammad-ahtisham-irfan/
+- 🟢 **Fiverr:** https://www.fiverr.com/ahtisham_irfan
 
-Open to remote freelance projects, contract work and full-time remote roles.
+<div align="center">
+
+*Clean code. Clear communication. Reliable delivery.*
+
+</div>
