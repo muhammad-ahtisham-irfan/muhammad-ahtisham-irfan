@@ -24,5 +24,6 @@ I prefer to start with one small, well-defined task so you can judge the quality
 
 - Email: ahtishamsoftwaredeveloper@gmail.com
 - Fiverr: https://www.fiverr.com/ahtisham_irfan
+- LinkedIn: https://www.linkedin.com/in/muhammad-ahtisham-irfan/
 
 Open to remote freelance projects, contract work and full-time remote roles.
