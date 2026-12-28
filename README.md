@@ -5,7 +5,8 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ahtisham-irfan/)
-[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/ahtisham_irfan)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Hire%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923079783046?text=Hi%20Ahtisham%2C%20I%20saw%20your%20GitHub%20profile%20and%20want%20to%20discuss%20a%20project)
+[![Fiverr](https://img.shields.io/badge/Fiverr-View%20Gigs-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/ahtisham_irfan)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahtishamsoftwaredeveloper@gmail.com)
 
 **Available for remote work** · Okara, Punjab, Pakistan
@@ -55,6 +56,7 @@ I prefer to start with one small, well-defined task — so you can judge the qua
 Open to **remote freelance projects, contract work, and full-time remote roles**.
 
 - 📧 **Email:** ahtishamsoftwaredeveloper@gmail.com
+- 💬 **WhatsApp:** https://wa.me/923079783046
 - 💼 **LinkedIn:** https://www.linkedin.com/in/muhammad-ahtisham-irfan/
 - 🟢 **Fiverr:** https://www.fiverr.com/ahtisham_irfan
 
