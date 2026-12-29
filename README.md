@@ -9,7 +9,7 @@
 [![Fiverr](https://img.shields.io/badge/Fiverr-View%20Gigs-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/ahtisham_irfan)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahtishamsoftwaredeveloper@gmail.com)
 
-**Available for remote work** · Okara, Punjab, Pakistan
+**Available for remote work** · Okara, Punjab, Pakistan · 🌐 [muhammad-ahtisham-irfan.github.io](https://muhammad-ahtisham-irfan.github.io/)
 
 </div>
 
@@ -19,7 +19,21 @@
 
 I'm a **Front-End Developer & Virtual Assistant** who helps small businesses and agencies with **clean, fast websites** and **reliable remote support**.
 
-I prefer to start with one small, well-defined task — so you can judge the quality before committing to anything bigger.
+I prefer to start with one small, well-defined task — so you can judge the quality before committing to anything bigger. Everything below is honest proof: sample projects and free tools with live demos and public code.
+
+## ⭐ Featured Projects
+
+| Project | What it proves | Live demo | Code |
+|---|---|---|---|
+| **Portfolio Website** | Responsive personal site, services + sample work + contact | [Demo](https://muhammad-ahtisham-irfan.github.io/portfolio-website/) | [Code](https://github.com/muhammad-ahtisham-irfan/portfolio-website) |
+| **Small Business Landing Page** *(sample)* | Mobile-first marketing page, accessible, fast | [Demo](https://muhammad-ahtisham-irfan.github.io/small-business-landing-page/) | [Code](https://github.com/muhammad-ahtisham-irfan/small-business-landing-page) |
+| **JavaScript Expense Tracker** *(sample)* | Vanilla JS app logic, filters, localStorage | [Demo](https://muhammad-ahtisham-irfan.github.io/javascript-expense-tracker/) | [Code](https://github.com/muhammad-ahtisham-irfan/javascript-expense-tracker) |
+| **WhatsApp Link Generator** *(free tool)* | Useful tool: validation, encoding, copy-to-clipboard | [Use it](https://muhammad-ahtisham-irfan.github.io/whatsapp-link-generator/) | [Code](https://github.com/muhammad-ahtisham-irfan/whatsapp-link-generator) |
+| **UI/UX Case Study** *(sample)* | App screens + explained design decisions | [Demo](https://muhammad-ahtisham-irfan.github.io/ui-ux-case-study/) | [Code](https://github.com/muhammad-ahtisham-irfan/ui-ux-case-study) |
+| **Python Invoice Generator** *(sample)* | Python CLI: CSV in, text + HTML invoice out | — | [Code](https://github.com/muhammad-ahtisham-irfan/python-invoice-generator) |
+| **CSV Cleaner** *(free tool)* | Python data cleaning: dedupe, trim, report | — | [Code](https://github.com/muhammad-ahtisham-irfan/csv-cleaner) |
+| **Image Compressor** *(free tool)* | Python + Pillow batch image optimisation | — | [Code](https://github.com/muhammad-ahtisham-irfan/image-compressor) |
+| **Design Samples** *(sample)* | Social posts + flyer for fictional businesses | — | [View](https://github.com/muhammad-ahtisham-irfan/design-samples) |
 
 ## 🛠️ What I Do
 
@@ -28,7 +42,7 @@ I prefer to start with one small, well-defined task — so you can judge the qua
 | Front-end websites & landing pages | UI/UX design support | Virtual assistance |
 | Website fixes & improvements | Graphic design (Photoshop) | Admin & operations |
 | Mobile-friendly, fast, accessible | Social media creatives | Customer support |
-| Python automation & AI experiments | Clean, modern layouts | Social media support |
+| Python automation & tools | Clean, modern layouts | Social media support |
 
 ## 🧰 Tech & Tools
 
@@ -39,7 +53,7 @@ I prefer to start with one small, well-defined task — so you can judge the qua
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Figma](https://img.shields.io/badge/UI%2FUX-Design-7C3AED?style=for-the-badge&logo=figma&logoColor=white)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX-Design-7C3AED?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
@@ -55,10 +69,11 @@ I prefer to start with one small, well-defined task — so you can judge the qua
 
 Open to **remote freelance projects, contract work, and full-time remote roles**.
 
-- 📧 **Email:** ahtishamsoftwaredeveloper@gmail.com
 - 💬 **WhatsApp:** https://wa.me/923079783046
+- 📧 **Email:** ahtishamsoftwaredeveloper@gmail.com
 - 💼 **LinkedIn:** https://www.linkedin.com/in/muhammad-ahtisham-irfan/
 - 🟢 **Fiverr:** https://www.fiverr.com/ahtisham_irfan
+- 🌐 **Website:** https://muhammad-ahtisham-irfan.github.io/
 
 <div align="center">
 
