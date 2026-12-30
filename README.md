@@ -25,14 +25,15 @@ I prefer to start with one small, well-defined task — so you can judge the qua
 
 | Project | What it proves | Live demo | Code |
 |---|---|---|---|
-| **Portfolio Website** | Responsive personal site, services + sample work + contact | [Demo](https://muhammad-ahtisham-irfan.github.io/portfolio-website/) | [Code](https://github.com/muhammad-ahtisham-irfan/portfolio-website) |
+| **Portfolio Website** | Responsive personal site, services + sample work + contact | [Demo](https://muhammad-ahtisham-irfan.github.io/portfolio-website/) | [Code](https://github.com/muhammad-ahtisham-irfan/portfolio-website)
 | **Small Business Landing Page** *(sample)* | Mobile-first marketing page, accessible, fast | [Demo](https://muhammad-ahtisham-irfan.github.io/small-business-landing-page/) | [Code](https://github.com/muhammad-ahtisham-irfan/small-business-landing-page) |
 | **JavaScript Expense Tracker** *(sample)* | Vanilla JS app logic, filters, localStorage | [Demo](https://muhammad-ahtisham-irfan.github.io/javascript-expense-tracker/) | [Code](https://github.com/muhammad-ahtisham-irfan/javascript-expense-tracker) |
 | **WhatsApp Link Generator** *(free tool)* | Useful tool: validation, encoding, copy-to-clipboard | [Use it](https://muhammad-ahtisham-irfan.github.io/whatsapp-link-generator/) | [Code](https://github.com/muhammad-ahtisham-irfan/whatsapp-link-generator) |
 | **UI/UX Case Study** *(sample)* | App screens + explained design decisions | [Demo](https://muhammad-ahtisham-irfan.github.io/ui-ux-case-study/) | [Code](https://github.com/muhammad-ahtisham-irfan/ui-ux-case-study) |
 | **Python Invoice Generator** *(sample)* | Python CLI: CSV in, text + HTML invoice out | — | [Code](https://github.com/muhammad-ahtisham-irfan/python-invoice-generator) |
 | **CSV Cleaner** *(free tool)* | Python data cleaning: dedupe, trim, report | — | [Code](https://github.com/muhammad-ahtisham-irfan/csv-cleaner) |
-| **Image Compressor** *(free tool)* | Python + Pillow batch image optimisation | — | [Code](https://github.com/muhammad-ahtisham-irfan/image-compressor) |
+| **WhatsApp Lead Assistant** *(sample)* | Guided lead capture for clinics and shops, opens WhatsApp with a pre-filled message | [Demo](https://muhammad-ahtisham-irfan.github.io/whatsapp-lead-assistant/) | [Code](https://github.com/muhammad-ahtisham-irfan/whatsapp-lead-assistant) |
+|**Image Compressor** *(free tool)* | Python + Pillow batch image optimisation | — | [Code](https://github.com/muhammad-ahtisham-irfan/image-compressor) |
 | **Design Samples** *(sample)* | Social posts + flyer for fictional businesses | — | [View](https://github.com/muhammad-ahtisham-irfan/design-samples) |
 
 ## 🛠️ What I Do
